@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chromosome View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bio-page chromosome-page">
+  <main class="bio-scene">
+    <p class="page-label">Chromosome</p>
+
+    <button id="chromosomeTrigger" class="chromosome-shell" type="button" aria-label="Zoom into the chromosome">
+      <span class="chromosome-shape">
+        <span class="chromosome-arm arm-left arm-top"></span>
+        <span class="chromosome-arm arm-right arm-top"></span>
+        <span class="chromosome-arm arm-left arm-bottom"></span>
+        <span class="chromosome-arm arm-right arm-bottom"></span>
+        <span class="chromosome-center"></span>
+      </span>
+      <span class="chromosome-ring chromosome-ring-one"></span>
+      <span class="chromosome-ring chromosome-ring-two"></span>
+    </button>
+
+    <p class="page-hint">Click the chromosome to zoom deeper</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

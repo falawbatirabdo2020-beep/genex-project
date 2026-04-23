@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protein Folding</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bio-page protein-page">
+  <main class="bio-scene">
+    <p class="page-label">Protein</p>
+
+    <section class="protein-shell" aria-label="Protein folding simulation">
+      <svg id="proteinModel" class="protein-svg" viewBox="0 0 1200 560" aria-hidden="true"></svg>
+      <div class="protein-panel">
+        <div class="protein-controls">
+          <label class="protein-control">
+            <span>Codon</span>
+            <select id="mutationCodon"></select>
+          </label>
+          <label class="protein-control">
+            <span>Mutation</span>
+            <select id="mutationTarget">
+              <option value="AUG">AUG</option>
+              <option value="GCU">GCU</option>
+              <option value="UUU">UUU</option>
+              <option value="GGA">GGA</option>
+              <option value="CAA">CAA</option>
+              <option value="UAC">UAC</option>
+              <option value="ACC">ACC</option>
+              <option value="GUG">GUG</option>
+              <option value="UGA">UGA</option>
+            </select>
+          </label>
+          <button id="applyMutation" class="protein-button" type="button">Apply Mutation</button>
+          <button id="resetMutation" class="protein-button protein-button-secondary" type="button">Reset</button>
+          <button id="proteinNext" class="protein-button protein-button-accent" type="button">Open Mutation View</button>
+        </div>
+        <p id="proteinInfo" class="protein-info">The translated peptide folds into a compact 3D-like structure.</p>
+      </div>
+    </section>
+
+    <p class="page-hint">Hover amino acids to inspect the folded chain.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

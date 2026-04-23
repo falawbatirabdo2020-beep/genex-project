@@ -1,0 +1,36 @@
+<!-- home.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeneX Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <main class="home-layout">
+    <section class="home-content">
+      <p class="home-kicker">Interactive Biology Platform</p>
+      <h1 class="home-title">GeneX</h1>
+      <p class="home-description">
+        An interactive platform to explore cells, DNA, and genetic processes.
+      </p>
+      <button id="startExploration" class="primary-button" type="button">
+        Start Exploration
+      </button>
+    </section>
+
+    <aside class="organism-sidebar" aria-label="Organism selection">
+      <h2 class="sidebar-title">Select Organism</h2>
+      <div class="organism-list">
+        <button class="organism-button is-selected" type="button">Human</button>
+        <button class="organism-button" type="button">Animal</button>
+        <button class="organism-button" type="button">Plant</button>
+        <button class="organism-button" type="button">Bacteria</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

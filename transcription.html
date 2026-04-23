@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transcription Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bio-page transcription-page">
+  <main class="bio-scene">
+    <p class="page-label">Transcription</p>
+
+    <section class="transcription-shell" aria-label="DNA transcription simulation">
+      <svg id="transcriptionModel" class="transcription-svg" viewBox="0 0 1200 520" aria-hidden="true"></svg>
+
+      <div class="transcription-controls">
+        <button id="transcriptionToggle" class="transcription-button" type="button">Start</button>
+        <label class="transcription-speed">
+          <span>Speed</span>
+          <input id="transcriptionSpeed" type="range" min="0.5" max="2" step="0.25" value="1">
+        </label>
+      </div>
+    </section>
+
+    <p class="page-hint">DNA unzips locally while RNA polymerase builds mRNA.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

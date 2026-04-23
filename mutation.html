@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mutation Comparison</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bio-page mutation-page">
+  <main class="bio-scene">
+    <p class="page-label">Mutation</p>
+
+    <section class="mutation-shell" aria-label="Mutation comparison view">
+      <div class="mutation-controls">
+        <label class="mutation-control">
+          <span>Base Position</span>
+          <select id="mutationBaseIndex"></select>
+        </label>
+        <label class="mutation-control">
+          <span>New Base</span>
+          <select id="mutationBaseValue">
+            <option value="A">A</option>
+            <option value="T">T</option>
+            <option value="G">G</option>
+            <option value="C">C</option>
+          </select>
+        </label>
+        <button id="applyBaseMutation" class="mutation-button" type="button">Apply Mutation</button>
+        <button id="resetBaseMutation" class="mutation-button mutation-button-secondary" type="button">Reset</button>
+      </div>
+
+      <div class="mutation-compare">
+        <section class="mutation-card">
+          <h2>Original</h2>
+          <div class="mutation-block">
+            <p class="mutation-label">DNA</p>
+            <div id="originalDna" class="mutation-sequence"></div>
+          </div>
+          <div class="mutation-block">
+            <p class="mutation-label">mRNA</p>
+            <div id="originalMrna" class="mutation-sequence"></div>
+          </div>
+          <div class="mutation-block">
+            <p class="mutation-label">Protein</p>
+            <div id="originalProtein" class="mutation-protein"></div>
+          </div>
+        </section>
+
+        <section class="mutation-card mutation-card-active">
+          <h2>Mutated</h2>
+          <div class="mutation-block">
+            <p class="mutation-label">DNA</p>
+            <div id="mutatedDna" class="mutation-sequence"></div>
+          </div>
+          <div class="mutation-block">
+            <p class="mutation-label">mRNA</p>
+            <div id="mutatedMrna" class="mutation-sequence"></div>
+          </div>
+          <div class="mutation-block">
+            <p class="mutation-label">Protein</p>
+            <div id="mutatedProtein" class="mutation-protein"></div>
+          </div>
+        </section>
+      </div>
+
+      <p id="mutationSummary" class="mutation-summary">Select one base to compare the original and mutated pathways.</p>
+    </section>
+
+    <p class="page-hint">One base change updates the relevant codon and amino acid only.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

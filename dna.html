@@ -1,0 +1,27 @@
+<!-- dna.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DNA View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bio-page dna-page">
+  <main class="bio-scene">
+    <p class="page-label">DNA</p>
+
+    <button id="dnaTrigger" class="dna-shell" type="button" aria-label="DNA double helix">
+      <span class="dna-glow dna-glow-left"></span>
+      <span class="dna-glow dna-glow-right"></span>
+      <span class="dna-viewport">
+        <svg id="dnaModel" class="dna-svg" viewBox="0 0 1200 420" aria-hidden="true"></svg>
+      </span>
+    </button>
+
+    <p class="page-hint">DNA double helix</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
